@@ -5,7 +5,7 @@ class Expression:
 		self.num3 = num3
 
 	def add_three(self):
-		"""Calculate and print the addition of the three numbers."""
+		"""Calculate the sum of three numbers."""
 		result = self.num1 + self.num2 + self.num3
 		print(f"The sum of {self.num1}, {self.num2} and {self.num3} is {result}")
 		return result
